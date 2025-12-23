@@ -1,0 +1,968 @@
+Categories,Segment name,Display,Gmail,Demand Gen,Search,Shopping,Video
+Affinity,/Banking & Finance,YES,YES,YES,YES,NO,YES
+Affinity,/Banking & Finance/Avid Investors,YES,YES,YES,YES,NO,YES
+Affinity,/Banking & Finance/Banks Online,NO,NO,NO,NO,NO,YES
+Affinity,/Beauty & Wellness,YES,YES,YES,YES,NO,YES
+Affinity,/Beauty & Wellness/Beauty Mavens,YES,YES,YES,YES,NO,YES
+Affinity,/Beauty & Wellness/Frequently Visits Salons,YES,YES,YES,YES,NO,YES
+Affinity,/Food & Dining,YES,YES,YES,YES,NO,YES
+Affinity,/Food & Dining/Coffee Shop Regulars,YES,YES,YES,YES,NO,YES
+Affinity,/Food & Dining/Cooking Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Food & Dining/Cooking Enthusiasts/30 Minute Chefs,YES,YES,YES,YES,NO,YES
+Affinity,/Food & Dining/Cooking Enthusiasts/Aspiring Chefs,YES,YES,YES,YES,NO,YES
+Affinity,/Food & Dining/Fast Food Cravers,YES,YES,YES,YES,NO,YES
+Affinity,/Food & Dining/Foodies,YES,YES,YES,YES,NO,YES
+Affinity,/Food & Dining/Frequently Dines Out,YES,YES,YES,YES,NO,YES
+Affinity,/Food & Dining/Frequently Dines Out/Diners by Meal,YES,YES,YES,NO,NO,YES
+Affinity,/Food & Dining/Frequently Dines Out/Diners by Meal/Frequently Eats Breakfast Out,YES,YES,YES,NO,NO,YES
+Affinity,/Food & Dining/Frequently Dines Out/Diners by Meal/Frequently Eats Dinner Out,YES,YES,YES,NO,NO,YES
+Affinity,/Food & Dining/Frequently Dines Out/Diners by Meal/Frequently Eats Lunch Out,YES,YES,YES,NO,NO,YES
+Affinity,/Food & Dining/Prefers Organic Food,NO,NO,NO,NO,NO,YES
+Affinity,/Food & Dining/Vegetarians & Vegans,NO,NO,NO,NO,NO,YES
+Affinity,/Food & Dining/Vegetarians & Vegans/Vegans,NO,NO,NO,NO,NO,YES
+Affinity,/Home & Garden,YES,YES,YES,YES,NO,YES
+Affinity,/Home & Garden/Do-It-Yourselfers,YES,YES,YES,YES,NO,YES
+Affinity,/Home & Garden/Home Decor Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Art & Theater Aficionados,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Business Professionals,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Charitable Donors & Volunteers,NO,NO,NO,NO,NO,YES
+Affinity,/Lifestyles & Hobbies/Family-Focused,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Family-Focused/Homeschooling Parents,NO,NO,NO,NO,NO,YES
+Affinity,/Lifestyles & Hobbies/Fashionistas,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Frequently Attends Live Events,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Green Living Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Nightlife Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Outdoor Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Pet Lovers,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Pet Lovers/Cat Lovers,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Pet Lovers/Dog Lovers,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Shutterbugs,YES,YES,YES,YES,NO,YES
+Affinity,/Lifestyles & Hobbies/Thrill Seekers,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Book Lovers,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Comics & Animation Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Gamers,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Gamers/Action Game Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Gamers/Adventure & Strategy Game Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Gamers/Casual & Social Gamers,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Gamers/Console Gamers,NO,NO,YES,NO,NO,YES
+Affinity,/Media & Entertainment/Gamers/Driving & Racing Game Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Gamers/Esports Fans,NO,NO,YES,NO,NO,YES
+Affinity,/Media & Entertainment/Gamers/Fans of New & Upcoming Video Games,NO,NO,YES,NO,NO,YES
+Affinity,/Media & Entertainment/Gamers/Hardcore Gamers,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Gamers/PC Gamers,NO,NO,YES,NO,NO,YES
+Affinity,/Media & Entertainment/Gamers/Roleplaying Game Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Gamers/Shooter Game Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Gamers/Sports Game Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Light TV Viewers,YES,NO,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Movie Lovers,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Movie Lovers/Action & Adventure Movie Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Movie Lovers/Comedy Movie Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Movie Lovers/Family Movie Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Movie Lovers/Fans of New & Upcoming Movies,NO,NO,YES,NO,NO,YES
+Affinity,/Media & Entertainment/Movie Lovers/Horror Movie Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Movie Lovers/Romance & Drama Movie Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Movie Lovers/Sci-Fi & Fantasy Movie Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Movie Lovers/South Asian Film Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Blues Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Classical Music Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Country Music Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Electronic Dance Music Fans,YES,YES,YES,NO,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Folk & Traditional Music Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Indie & Alternative Rock Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Jazz Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Metalheads,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Pop Music Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Rap & Hip Hop Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Rock Music Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/Spanish-Language Music Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/Music Lovers/World Music Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/TV Lovers,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/TV Lovers/Documentary & NOnfiction TV Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/TV Lovers/Family Television Fans,YES,YES,YES,YES,NO,YES
+Affinity,"/Media & Entertainment/TV Lovers/Game, Reality & Talk Show Fans",YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/TV Lovers/Sci-Fi & Fantasy TV Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/TV Lovers/TV Comedy Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Media & Entertainment/TV Lovers/TV Drama Fans,YES,YES,YES,YES,NO,YES
+Affinity,/News & Politics,YES,YES,YES,YES,NO,YES
+Affinity,/News & Politics/Avid News Readers,YES,YES,YES,YES,NO,YES
+Affinity,/News & Politics/Avid News Readers/Avid Business News Readers,YES,YES,YES,YES,NO,YES
+Affinity,/News & Politics/Avid News Readers/Avid Local News Readers,YES,YES,YES,YES,NO,YES
+Affinity,/News & Politics/Avid News Readers/Avid Political News Readers,YES,YES,YES,YES,NO,YES
+Affinity,/News & Politics/Avid News Readers/Avid World News Readers,YES,YES,YES,YES,NO,YES
+Affinity,/News & Politics/Avid News Readers/Entertainment News Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/News & Politics/Avid News Readers/Men's Media Fans,YES,YES,YES,YES,NO,YES
+Affinity,/News & Politics/Avid News Readers/Women's Media Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Shoppers,YES,YES,YES,YES,NO,YES
+Affinity,/Shoppers/Bargain Hunters,YES,YES,YES,YES,NO,YES
+Affinity,/Shoppers/Luxury Shoppers,YES,YES,YES,YES,NO,YES
+Affinity,/Shoppers/Shopaholics,YES,YES,YES,YES,NO,YES
+Affinity,/Shoppers/Shoppers by Store Type,YES,YES,YES,NO,NO,YES
+Affinity,/Shoppers/Shoppers by Store Type/Convenience Store Shoppers,YES,YES,YES,NO,NO,YES
+Affinity,/Shoppers/Shoppers by Store Type/Department Store Shoppers,YES,YES,YES,NO,NO,YES
+Affinity,/Shoppers/Shoppers by Store Type/Grocery Shoppers,NO,YES,YES,NO,NO,YES
+Affinity,/Shoppers/Shoppers by Store Type/Superstore Shoppers,YES,YES,YES,NO,NO,YES
+Affinity,/Shoppers/Value Shoppers,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Health & Fitness Buffs,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Health & Fitness Buffs/Weightlifters,NO,NO,NO,NO,NO,YES
+Affinity,/Sports & Fitness/Health & Fitness Buffs/Yoga Lovers,NO,NO,NO,NO,NO,YES
+Affinity,/Sports & Fitness/Sports Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/American Football Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Australian Football Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Baseball Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Basketball Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Boating & Sailing Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Cricket Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Cycling Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Fight & Wrestling Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Golf Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Hockey Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Motor Sports Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Racquetball Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Rugby Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Running Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Skiing Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Soccer Fans,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Swimming Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Tennis Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Water Sports Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Sports & Fitness/Sports Fans/Winter Sports Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Technology,YES,YES,YES,YES,NO,YES
+Affinity,/Technology/Mobile Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Technology/Social Media Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Technology/Technophiles,YES,YES,YES,YES,NO,YES
+Affinity,/Technology/Technophiles/Audiophiles,NO,YES,NO,YES,NO,YES
+Affinity,/Technology/Technophiles/Cloud Services Power Users,YES,YES,NO,YES,NO,YES
+Affinity,/Technology/Technophiles/High-End Computer Aficionados,YES,YES,NO,YES,NO,YES
+Affinity,/Technology/Technophiles/Home Automation Enthusiasts,YES,YES,NO,YES,NO,YES
+Affinity,/Travel,YES,YES,YES,YES,NO,YES
+Affinity,/Travel/Business Travelers,YES,YES,NO,YES,NO,NO
+Affinity,/Travel/Travel Buffs,YES,YES,YES,YES,NO,YES
+Affinity,/Travel/Travel Buffs/Beachbound Travelers,YES,YES,YES,YES,NO,YES
+Affinity,/Travel/Travel Buffs/Family Vacationers,YES,YES,YES,YES,NO,YES
+Affinity,/Travel/Travel Buffs/Luxury Travelers,YES,YES,YES,YES,NO,YES
+Affinity,/Travel/Travel Buffs/SNOwbound Travelers,YES,YES,YES,YES,NO,YES
+Affinity,/Vehicles & Transportation,YES,YES,YES,YES,NO,YES
+Affinity,/Vehicles & Transportation/Auto Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Vehicles & Transportation/Auto Enthusiasts/Motorcycle Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Vehicles & Transportation/Auto Enthusiasts/Performance & Luxury Vehicle Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Vehicles & Transportation/Auto Enthusiasts/Truck & SUV Enthusiasts,YES,YES,YES,YES,NO,YES
+Affinity,/Vehicles & Transportation/Transportation Modes,YES,YES,NO,YES,NO,YES
+Affinity,/Vehicles & Transportation/Transportation Modes/Public Transit Users,YES,YES,NO,YES,NO,YES
+Affinity,/Vehicles & Transportation/Transportation Modes/Taxi Service Users,YES,YES,NO,YES,NO,YES
+In-Market,/Apparel & Accessories,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Activewear,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Activewear/Running Apparel,NO,NO,NO,YES,NO,YES
+In-Market,/Apparel & Accessories/Activewear/Yoga Apparel,NO,NO,NO,YES,NO,YES
+In-Market,/Apparel & Accessories/Backpacks,YES,YES,NO,NO,NO,NO
+In-Market,/Apparel & Accessories/Costumes,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Eyewear,YES,YES,NO,YES,NO,YES
+In-Market,/Apparel & Accessories/Eyewear/Eyeglasses & Contact Lenses,NO,YES,NO,NO,NO,YES
+In-Market,/Apparel & Accessories/Eyewear/Sunglasses,YES,YES,NO,YES,NO,YES
+In-Market,/Apparel & Accessories/Formal Wear,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Formal Wear/Bridal Wear,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Formal Wear/Suits & Business Attire,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Handbags,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Hats,YES,YES,NO,NO,NO,NO
+In-Market,/Apparel & Accessories/Jewelry & Watches,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Jewelry & Watches/Fine Jewelry,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Jewelry & Watches/Fine Jewelry/Necklaces,YES,YES,NO,YES,NO,YES
+In-Market,/Apparel & Accessories/Jewelry & Watches/Watches,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Jewelry & Watches/Wedding & Engagement Rings,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Lingerie,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Luggage,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Men's Apparel,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Outerwear,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Pants,YES,YES,NO,NO,NO,NO
+In-Market,/Apparel & Accessories/Shirts & Tops,YES,YES,NO,NO,NO,NO
+In-Market,/Apparel & Accessories/Shoes,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Shoes/Athletic Shoes,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Shoes/Boots,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Shoes/Dress Shoes,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Socks,YES,YES,NO,YES,NO,YES
+In-Market,/Apparel & Accessories/Swimwear,YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Underwear,YES,YES,NO,YES,NO,YES
+In-Market,"/Apparel & Accessories/Wallets, Briefcases & Leather Goods",YES,YES,YES,YES,NO,YES
+In-Market,/Apparel & Accessories/Women's Apparel,YES,YES,YES,YES,NO,YES
+In-Market,/Arts & Crafts Supplies,YES,YES,NO,YES,NO,YES
+In-Market,/Autos & Vehicles,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Parts & Accessories,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Parts & Accessories/Auto Exterior Parts & Accessories,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Parts & Accessories/Auto Interior Parts & Accessories,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Parts & Accessories/Automotive Electronic Components,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Parts & Accessories/Car Batteries,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Parts & Accessories/Car Brakes,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Parts & Accessories/Engine & Transmission,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Parts & Accessories/High Performance & Aftermarket Auto Parts,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Parts & Accessories/Wheels & Tires,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Repair & Maintenance,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Repair & Maintenance/Brake Service & Repair,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Repair & Maintenance/Collision & Auto Body Repair,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Repair & Maintenance/Glass Repair & Replacement,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Repair & Maintenance/Oil Changes,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Auto Repair & Maintenance/Transmission Repair,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Acura,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Alfa Romeo,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Audi,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/BMW,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Buick,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Cadillac,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Chevrolet,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Chrysler,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Citro禱n,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Dodge,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Fiat,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Ford,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/GMC,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Honda,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Hyundai,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Infiniti,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Isuzu,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Jaguar,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Jeep,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Kia,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Land Rover,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Lexus,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Lincoln,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Maserati,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Mazda,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Mercedes-Benz,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Mini,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Mitsubishi,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Nissan,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Peugeot,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Porsche,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Ram Trucks,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Renault,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/SEAT,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Scion,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Subaru,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Suzuki,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Tesla Motors,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Toyota,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Vauxhall-Opel,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Volkswagen,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Brand/Volvo,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Classic Vehicles,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Compact Cars,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Compact Cars/Compact Cars (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Compact Cars/Compact Cars (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Convertibles,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Convertibles/Convertibles (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Convertibles/Convertibles (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Coupes,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Coupes/Coupes (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Coupes/Coupes (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Crossovers,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Crossovers/Crossovers (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Crossovers/Crossovers (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Diesel Vehicles,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Diesel Vehicles/Diesel Vehicles (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Diesel Vehicles/Diesel Vehicles (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Hatchbacks,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Hatchbacks/Hatchbacks (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Hatchbacks/Hatchbacks (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Hybrid & Alternative Vehicles,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Hybrid & Alternative Vehicles/Hybrid & Alternative Vehicles (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Hybrid & Alternative Vehicles/Hybrid & Alternative Vehicles (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Luxury Vehicles,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Luxury Vehicles/Luxury Vehicles (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Luxury Vehicles/Luxury Vehicles (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Microcars & Subcompacts,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Microcars & Subcompacts/Microcars & Subcompacts (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Microcars & Subcompacts/Microcars & Subcompacts (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Motorcycles,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Motorcycles/Motorcycles (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Motorcycles/Motorcycles (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Off-Road Vehicles,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Off-Road Vehicles/Off-Road Vehicles (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Off-Road Vehicles/Off-Road Vehicles (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Pickup Trucks,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Pickup Trucks/Pickup Trucks (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Pickup Trucks/Pickup Trucks (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/SUVs,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/SUVs/SUVs (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/SUVs/SUVs (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Scooters & Mopeds,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Scooters & Mopeds/Scooters & Mopeds (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Scooters & Mopeds/Scooters & Mopeds (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Sedans,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Sedans/Sedans (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Sedans/Sedans (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Sports Cars,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Sports Cars/Sports Cars (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Sports Cars/Sports Cars (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Station Wagons,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Station Wagons/Station Wagons (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Station Wagons/Station Wagons (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Vans & Minivans,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Vans & Minivans/Vans & Minivans (New),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Motor Vehicles/Motor Vehicles by Type/Vans & Minivans/Vans & Minivans (Used),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Vehicles (Other),YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Vehicles (Other)/Bicycles & Accessories,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Vehicles (Other)/Boats & Watercraft,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Vehicles (Other)/Campers & RVs,YES,YES,YES,YES,NO,YES
+In-Market,/Autos & Vehicles/Vehicles (Other)/Commercial Vehicles,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Baby & Children's Apparel,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Baby & Children's Apparel/Baby & Toddler Apparel,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Baby & Children's Apparel/Children's Apparel,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Child Car Seats,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Childcare & Education,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Childcare & Education/Childcare,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Childcare & Education/Early Childhood Education,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Diapers & Baby Hygiene Products,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Infant & Toddler Feeding,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Infant & Toddler Feeding/Infant Feeding Supplies,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Infant & Toddler Feeding/Toddler Meals,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Strollers & Baby Carriages,YES,YES,YES,YES,NO,YES
+In-Market,/Baby & Children's Products/Toys & Games,YES,YES,YES,YES,NO,YES
+In-Market,/Beauty Products & Services,YES,YES,YES,YES,NO,YES
+In-Market,/Beauty Products & Services/Bath & Body Products,YES,YES,YES,YES,NO,YES
+In-Market,/Beauty Products & Services/Hair Care Products,YES,YES,YES,YES,NO,YES
+In-Market,/Beauty Products & Services/Makeup & Cosmetics,YES,YES,YES,YES,NO,YES
+In-Market,/Beauty Products & Services/Makeup & Cosmetics/Eye Makeup,YES,YES,NO,YES,NO,YES
+In-Market,/Beauty Products & Services/Makeup & Cosmetics/Face Makeup,YES,YES,NO,YES,NO,YES
+In-Market,/Beauty Products & Services/Makeup & Cosmetics/Lip Makeup,YES,YES,NO,YES,NO,YES
+In-Market,/Beauty Products & Services/Makeup & Cosmetics/Nail Care Products,YES,YES,NO,YES,NO,YES
+In-Market,/Beauty Products & Services/Perfumes & Fragrances,YES,YES,YES,YES,NO,YES
+In-Market,/Beauty Products & Services/Skin Care Products,YES,YES,YES,YES,NO,YES
+In-Market,/Beauty Products & Services/Skin Care Products/Anti-Aging Skin Care Products,YES,YES,NO,NO,NO,NO
+In-Market,/Beauty Products & Services/Skin Care Products/Face Lotions & Moisturizers,YES,YES,NO,YES,NO,YES
+In-Market,/Beauty Products & Services/Skin Care Products/Facial Cleansers & Makeup Removers,YES,YES,NO,YES,NO,YES
+In-Market,/Beauty Products & Services/Spas & Beauty Services,YES,YES,YES,YES,NO,YES
+In-Market,/Beauty Products & Services/Spas & Beauty Services/Manicures & Pedicures,NO,NO,NO,YES,NO,YES
+In-Market,/Beauty Products & Services/Tanning & Sun Care Products,YES,YES,YES,YES,NO,YES
+In-Market,/Business & Industrial Products,YES,YES,NO,YES,NO,YES
+In-Market,/Business & Industrial Products/Food Service Equipment,YES,YES,NO,NO,NO,YES
+In-Market,/Business & Industrial Products/Material Handling Equipment,NO,YES,NO,NO,NO,YES
+In-Market,/Business & Industrial Products/Signage,YES,YES,NO,NO,NO,YES
+In-Market,/Business & Industrial Products/Work Safety Protective Gear,NO,YES,NO,NO,NO,YES
+In-Market,/Business Services,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Advertising & Marketing Services,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Advertising & Marketing Services/Email Marketing Services,NO,NO,NO,YES,NO,YES
+In-Market,/Business Services/Advertising & Marketing Services/SEO & SEM Services,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Financial Services,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Printing & Document Services,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Enterprise Software,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Enterprise Software/CRM Solutions,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Enterprise Software/Collaboration & Conferencing Tools,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Enterprise Software/ERP Solutions,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Enterprise Software/Helpdesk & Customer Support Solutions,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Network Systems & Services,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Network Systems & Services/Hosted Data & Cloud Storage,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Network Systems & Services/Network & Enterprise Security,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Network Systems & Services/Network Equipment & Virtualization,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Network Systems & Services/Network Management,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Web Services,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Web Services/Domain Registration,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Web Services/Web Design & Development,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Business Technology/Web Services/Web Hosting,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Corporate Event Planning,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Office Supplies,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Office Supplies/Office Furniture,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Payment Processing & Merchant Services,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Payroll Services,YES,YES,YES,YES,NO,YES
+In-Market,/Business Services/Physical Security & Access Control,NO,NO,NO,YES,NO,YES
+In-Market,/Business Services/Staffing & Recruitment Services,YES,YES,YES,YES,NO,YES
+In-Market,/Computers & Peripherals,YES,YES,YES,YES,NO,YES
+In-Market,/Computers & Peripherals/Computer Accessories & Components,YES,YES,YES,YES,NO,YES
+In-Market,/Computers & Peripherals/Computer Accessories & Components/Computer Monitors,YES,YES,YES,YES,NO,YES
+In-Market,/Computers & Peripherals/Computer Accessories & Components/Memory & Storage,YES,YES,YES,YES,NO,YES
+In-Market,/Computers & Peripherals/Computers,YES,YES,YES,YES,NO,YES
+In-Market,/Computers & Peripherals/Computers/Desktop Computers,YES,YES,YES,YES,NO,YES
+In-Market,/Computers & Peripherals/Computers/Laptops & Notebooks,YES,YES,YES,YES,NO,YES
+In-Market,/Computers & Peripherals/Computers/Tablets & Ultraportable Devices,YES,YES,YES,YES,NO,YES
+In-Market,"/Computers & Peripherals/Printers, Scanners & Faxes",YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Audio,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Audio/Car Audio,NO,NO,NO,YES,NO,YES
+In-Market,/Consumer Electronics/Audio/Headphones & Headsets,YES,YES,NO,YES,NO,YES
+In-Market,/Consumer Electronics/Audio/Pro Musician & DJ Equipment,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Audio/Speakers,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Audio/Stereo Systems,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Batteries,YES,YES,NO,NO,NO,YES
+In-Market,/Consumer Electronics/Camcorders,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Cameras,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Cameras/Camera Lenses,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Cameras/Digital SLRs,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Game Consoles,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Game Consoles/Nintendo Consoles,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Game Consoles/Sony PlayStation,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Game Consoles/Xbox,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Home Theater Systems,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Mobile Phone Accessories,YES,YES,NO,YES,NO,YES
+In-Market,/Consumer Electronics/Mobile Phones,YES,YES,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Mobile Phones/Android Phones,NO,NO,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Mobile Phones/iOS Phones,NO,NO,YES,YES,NO,YES
+In-Market,/Consumer Electronics/Power Adapters & Chargers,NO,YES,NO,NO,NO,YES
+In-Market,/Consumer Electronics/Televisions,YES,YES,YES,YES,NO,YES
+In-Market,/Dating Services,YES,YES,YES,YES,NO,YES
+In-Market,/Education,YES,YES,YES,YES,NO,YES
+In-Market,/Education/Foreign Language Study,YES,YES,YES,YES,NO,YES
+In-Market,/Education/Post-Secondary Education,YES,YES,YES,YES,NO,YES
+In-Market,/Education/Post-Secondary Education/Arts & Design Education,YES,YES,YES,YES,NO,YES
+In-Market,/Education/Post-Secondary Education/Business Education,YES,YES,YES,YES,NO,YES
+In-Market,/Education/Post-Secondary Education/Cosmetology Education & Training,YES,YES,YES,YES,NO,YES
+In-Market,/Education/Post-Secondary Education/Health Care Education,NO,NO,NO,YES,NO,YES
+In-Market,/Education/Post-Secondary Education/Health Care Education/Nursing Education,NO,NO,NO,YES,NO,YES
+In-Market,/Education/Post-Secondary Education/Technology Education,YES,YES,YES,YES,NO,YES
+In-Market,/Education/Primary & Secondary Schools (K-12),YES,YES,YES,YES,NO,YES
+In-Market,/Education/Study Abroad Programs,YES,YES,YES,YES,NO,YES
+In-Market,/Education/Test Preparation & Tutoring,YES,YES,YES,YES,NO,YES
+In-Market,/Employment,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Accounting & Finance Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Career Consulting Services,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Clerical & Administrative Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Education Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Executive & Management Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Government & Public Sector Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Health & Medical Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/IT & Technical Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Internships,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Legal Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Resumes & Portfolios,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Retail Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Sales & Marketing Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Employment/Temporary & Seasonal Jobs,YES,YES,YES,YES,NO,YES
+In-Market,/Event Tickets,YES,YES,YES,YES,NO,YES
+In-Market,/Event Tickets/Concert & Music Festival Tickets,YES,YES,YES,YES,NO,YES
+In-Market,/Event Tickets/Performing Arts Tickets,YES,YES,YES,YES,NO,YES
+In-Market,/Event Tickets/Performing Arts Tickets/Broadway & Theater Tickets,YES,YES,YES,YES,NO,YES
+In-Market,/Event Tickets/Sports Tickets,YES,YES,YES,YES,NO,YES
+In-Market,/Event Tickets/Sports Tickets/American Football Tickets,YES,YES,YES,YES,NO,YES
+In-Market,/Event Tickets/Sports Tickets/Baseball Tickets,YES,YES,YES,YES,NO,YES
+In-Market,/Event Tickets/Sports Tickets/Basketball Tickets,YES,YES,YES,YES,NO,YES
+In-Market,/Event Tickets/Sports Tickets/Hockey Tickets,YES,YES,YES,YES,NO,YES
+In-Market,/Event Tickets/Sports Tickets/Soccer Tickets,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Banking Services,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Banking Services/Debit & Checking Services,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Banking Services/Savings Accounts,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending/Auto Loans,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending/Business Loans,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending/Credit Cards,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending/Credit Reports & Monitoring Services,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending/Mortgage,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending/Mortgage/Home Equity Loans,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending/Mortgage/Home Purchase Loans,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending/Mortgage/Mortgage Refinancing,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending/Personal Loans,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Credit & Lending/Student Loans,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Financial Planning,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Financial Planning/Estate Planning,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Financial Planning/Retirement Planning,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Insurance,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Insurance/Auto Insurance,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Insurance/Health Insurance,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Insurance/Home Insurance,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Insurance/Life Insurance,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Insurance/Travel Insurance,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Investment Services,YES,YES,YES,YES,NO,YES
+In-Market,/Financial Services/Tax Preparation Services & Software,YES,YES,YES,YES,NO,YES
+In-Market,/Food,NO,YES,YES,YES,NO,YES
+In-Market,/Food/Baked Goods,NO,YES,NO,YES,NO,YES
+In-Market,/Food/Candy & Chocolate,NO,YES,NO,YES,NO,YES
+In-Market,/Food/Condiments & Sauces,NO,YES,NO,NO,NO,YES
+In-Market,/Food/Cooking & Baking Ingredients,NO,YES,NO,NO,NO,YES
+In-Market,/Food/Grocery Delivery,NO,NO,YES,YES,NO,YES
+In-Market,/Food/Restaurant Delivery & Takeout,NO,NO,YES,YES,NO,YES
+In-Market,/Gifts & Occasions,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Flowers,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Gift Baskets,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Holiday Items & Decorations,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Holiday Items & Decorations/Christmas Items & Decor,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Holiday Items & Decorations/Halloween Items & Decor,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Holiday Items & Decorations/Valentine's Day Items & Decor,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Party Supplies & Planning,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Party Supplies & Planning/Event Planning Services,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Party Supplies & Planning/Party Supplies,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Personalized Gifts,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Photo & Video Services,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Photo & Video Services/Event Photographers & Studios,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Photo & Video Services/Photo Printing Services,YES,YES,YES,YES,NO,YES
+In-Market,/Gifts & Occasions/Wedding Planning,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Cookware & Bakeware,YES,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Architectural Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Carpet Installation,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Door & Window Installation,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Electrician Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Flooring Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/General Contracting & Remodeling Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Home Cleaning Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Home Inspection Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Interior Design & Decorating Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Landscape Design,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Lawn & Garden Maintenance,NO,NO,NO,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Locksmith Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Painting Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Pest Control Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Plumbing Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home & Garden Services/Roofing Services,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Climate Control Appliances,YES,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Climate Control Appliances/Air Conditioners,YES,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Appliances/Climate Control Appliances/Fans,YES,YES,NO,NO,NO,NO
+In-Market,/Home & Garden/Home Appliances/Cooking Ranges & Stoves,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Dishwashers,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Kitchen Appliance Accessories,NO,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Kitchen Appliance Accessories/Coffee Maker & Espresso Machine Accessories,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Appliances/Kitchen Appliance Accessories/Mixer & Blender Accessories,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Appliances/Kitchen Appliance Accessories/Refrigerator Accessories,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Appliances/Microwaves,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Refrigerators,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Small Appliances,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Small Appliances/Coffee & Espresso Makers,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Small Appliances/Juicers & Blenders,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Small Appliances/Mixers,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Vacuums,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Appliances/Washers & Dryers,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Decor,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Decor/Bedding,YES,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home Decor/Curtains & Window Treatments,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Decor/Curtains & Window Treatments/Curtains & Drapes,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Decor/Curtains & Window Treatments/Window Blinds & Shades,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Decor/Fine Art,NO,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home Decor/Fireplaces,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Decor/Lights & Fixtures,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Decor/Lights & Fixtures/Ceiling Light Fixtures,NO,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home Decor/Lights & Fixtures/Wall Light Fixtures,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Decor/Linens,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Decor/Rugs & Carpets,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Furnishings,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Bedroom,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Bedroom/Beds & Bed Frames,YES,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Bedroom/Mattresses,YES,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Home Office,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Home Office/Desks,NO,NO,NO,NO,NO,NO
+In-Market,/Home & Garden/Home Furnishings/Home Office/Office Chairs,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Home Storage & Shelving,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Kitchen & Dining Room,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Kitchen & Dining Room/Kitchen & Dining Room Chairs,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Kitchen & Dining Room/Kitchen & Dining Room Tables,NO,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Kitchen & Dining Room/Stools,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Living Room,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Furnishings/Living Room/Accent Tables,YES,YES,NO,NO,NO,NO
+In-Market,/Home & Garden/Home Furnishings/Living Room/Sofas,YES,YES,NO,NO,NO,NO
+In-Market,/Home & Garden/Home Furnishings/Nursery,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Improvement,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Improvement/Flooring,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Improvement/Kitchen & Bathroom Cabinets,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Improvement/Kitchen & Bathroom Counters,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Improvement/Paint,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Improvement/Plumbing Fixture Hardware & Parts,NO,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home Improvement/Plumbing Fixtures,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Improvement/Power & Electrical Supplies,NO,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Home Improvement/Tools,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Home Improvement/Tools/Measuring Tools & Sensors,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Home Security,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Household Supplies,YES,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Household Supplies/Household Cleaning Supplies,YES,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Household Supplies/Pest Control Supplies,YES,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Kitchen Tools & Utensils,YES,YES,NO,NO,NO,NO
+In-Market,/Home & Garden/Outdoor Items,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Outdoor Items/BBQ & Grill Accessories,NO,YES,NO,NO,NO,YES
+In-Market,/Home & Garden/Outdoor Items/BBQs & Grills,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Outdoor Items/Garden & Outdoor Furniture,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Outdoor Items/Garden & Outdoor Furniture/Outdoor Furniture Sets,NO,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Outdoor Items/Garden Sheds & Outdoor Structures,YES,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Outdoor Items/Lawn Care & Gardening Supplies,YES,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Outdoor Items/Lawn Mowers,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Outdoor Items/Pools & Spas,YES,YES,YES,YES,NO,YES
+In-Market,/Home & Garden/Pet Supplies,YES,YES,NO,YES,NO,YES
+In-Market,/Home & Garden/Pet Supplies/Cat Food & Supplies,YES,YES,NO,NO,NO,NO
+In-Market,/Home & Garden/Pet Supplies/Dog Food & Supplies,YES,YES,NO,NO,NO,NO
+In-Market,/Home & Garden/Tableware,YES,YES,NO,YES,NO,YES
+In-Market,/Media,NO,YES,NO,YES,NO,YES
+In-Market,/Media/Audio Streaming Subscription Services,NO,NO,NO,NO,NO,NO
+In-Market,/Media/Books,NO,YES,NO,YES,NO,YES
+In-Market,/Media/DVDs & Videos,NO,YES,NO,YES,NO,YES
+In-Market,/Media/Video Games,NO,YES,NO,YES,NO,YES
+In-Market,/Media/Video Streaming Subscription Services,NO,NO,NO,NO,NO,NO
+In-Market,/Musical Instruments & Accessories,YES,YES,NO,YES,NO,YES
+In-Market,/Real Estate,YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Commercial Properties,YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Commercial Properties/Commercial Properties (For Rent),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Commercial Properties/Commercial Properties (For Sale),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Moving & Relocation,YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties,YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Rent),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Rent)/Apartments (For Rent),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Rent)/Apartments (For Rent)/Furnished Apartments,NO,NO,NO,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Rent)/Apartments (For Rent)/Unfurnished Apartments,NO,NO,NO,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Rent)/Houses (For Rent),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Sale),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Sale)/Apartments (For Sale),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Sale)/Apartments (For Sale)/New Apartments (For Sale),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Sale)/Apartments (For Sale)/Preowned Apartments (For Sale),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Sale)/Houses (For Sale),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Sale)/Houses (For Sale)/New Houses (For Sale),YES,YES,YES,YES,NO,YES
+In-Market,/Real Estate/Residential Properties/Residential Properties (For Sale)/Houses (For Sale)/Preowned Houses (For Sale),YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Back-to-School Shopping,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Back-to-School Shopping/Back-to-School Apparel & Accessories,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Back-to-School Shopping/School Supplies,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Black Friday Shopping,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Black Friday Shopping/In-Store Black Friday Shopping,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Black Friday Shopping/Online Black Friday Shopping,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Christmas Shopping,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Christmas Shopping/After-Christmas Sale Shopping,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Christmas Shopping/In-Store Christmas Shopping,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Christmas Shopping/Online Christmas Shopping,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Mother's Day Shopping,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Mother's Day Shopping/Mother's Day Dining,YES,YES,YES,YES,NO,YES
+In-Market,/Seasonal Shopping/Mother's Day Shopping/Mother's Day Flowers & Greeting Cards,YES,YES,YES,YES,NO,YES
+In-Market,/Software,YES,YES,YES,YES,NO,YES
+In-Market,/Software/Accounting Software,YES,YES,YES,YES,NO,YES
+In-Market,/Software/Antivirus & Security Software,YES,YES,YES,YES,NO,YES
+In-Market,/Software/Audio & Music Software,YES,YES,YES,YES,NO,YES
+In-Market,/Software/Business & Productivity Software,YES,YES,YES,YES,NO,YES
+In-Market,/Software/Design Software,YES,YES,YES,YES,NO,YES
+In-Market,/Software/Design Software/Drawing & Animation Software,YES,YES,YES,YES,NO,YES
+In-Market,/Software/Design Software/Photo Software,YES,YES,YES,YES,NO,YES
+In-Market,/Software/Video Software,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness/Fitness Products & Services,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness/Fitness Products & Services/Exercise Equipment,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness/Fitness Products & Services/Exercise Equipment/Fitness Technology Products,YES,YES,NO,NO,NO,NO
+In-Market,/Sports & Fitness/Fitness Products & Services/Exercise Equipment/Weights & Strength Training Equipment,YES,YES,NO,YES,NO,YES
+In-Market,/Sports & Fitness/Fitness Products & Services/Fitness Classes & Personal Training Services,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness/Fitness Products & Services/Gyms & Athletic Clubs,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness/Outdoor Recreational Equipment,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness/Outdoor Recreational Equipment/Camping & Hiking Equipment,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness/Outdoor Recreational Equipment/Fishing Equipment,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness/Sporting Goods,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness/Sporting Goods/Baseball Equipment,NO,NO,NO,YES,NO,YES
+In-Market,/Sports & Fitness/Sporting Goods/Golf Equipment,YES,YES,YES,YES,NO,YES
+In-Market,/Sports & Fitness/Sporting Goods/Hockey Equipment,NO,NO,NO,YES,NO,YES
+In-Market,/Sports & Fitness/Sporting Goods/Skateboarding Equipment,NO,NO,NO,YES,NO,YES
+In-Market,/Sports & Fitness/Sporting Goods/Soccer Equipment,NO,NO,NO,YES,NO,YES
+In-Market,/Sports & Fitness/Sporting Goods/Water Activities Equipment & Accessories,NO,NO,NO,YES,NO,YES
+In-Market,/Sports & Fitness/Sporting Goods/Winter Sports Equipment & Accessories,YES,YES,YES,YES,NO,YES
+In-Market,/Telecom,YES,YES,YES,YES,NO,YES
+In-Market,/Telecom/Cable & Satellite TV Providers,YES,YES,YES,YES,NO,YES
+In-Market,/Telecom/Internet Service Providers,YES,YES,YES,YES,NO,YES
+In-Market,/Telecom/Mobile Phone Service Providers,YES,YES,YES,YES,NO,YES
+In-Market,/Travel,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Air Travel,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Air Travel/Air Travel by Class,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Air Travel/Air Travel by Class/Business & First Class,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Air Travel/Air Travel by Class/Economy Class,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Bus & Rail Travel,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Car Rental,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Car Rental/Economy, Compact & Mid-size Car Rental",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Car Rental/Full-size & Standard Car Rental,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Car Rental/Luxury, Convertible & Specialty Car Rental",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Car Rental/Minivan & SUV Rental,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Cruises,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Hotels & Accommodations,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Hotels & Accommodations/Hotels by Star Rating,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Hotels & Accommodations/Hotels by Star Rating/1 & 2 Star Hotels,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Hotels & Accommodations/Hotels by Star Rating/3 Star Hotels,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Hotels & Accommodations/Hotels by Star Rating/4 Star Hotels,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Hotels & Accommodations/Hotels by Star Rating/5 Star Hotels,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Hotels & Accommodations/Vacation Rentals,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Sightseeing Tours & Tourist Attractions,YES,YES,NO,NO,NO,NO
+In-Market,/Travel/Trips by Destination,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Australia,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Australia/Trips to Brisbane,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Australia/Trips to Melbourne,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Australia/Trips to Perth,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Australia/Trips to Sydney,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to China,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to China/Trips to Beijing,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to China/Trips to Chengdu,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to China/Trips to Guangzhou,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to China/Trips to Shanghai,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Hong Kong,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Ahmedabad,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Bangalore,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Chennai,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Delhi,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Goa,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Hyderabad,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Jaipur,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Kochi (India),NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Kolkata,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Mumbai,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to India/Trips to Pune,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Indonesia,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Indonesia/Trips to Bali,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Indonesia/Trips to Bandung,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Indonesia/Trips to Jakarta,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Japan,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Japan/Trips to Fukuoka,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Japan/Trips to Kyoto-Osaka-Kobe,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Japan/Trips to Nagoya,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Japan/Trips to Okinawa,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Japan/Trips to Sapporo,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Japan/Trips to Tokyo,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Malaysia,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Malaysia/Trips to Kuala Lumpur,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Malaysia/Trips to Penang,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Nepal,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to New Zealand,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Seoul,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Singapore,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Sri Lanka,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Taipei,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Thailand,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Thailand/Trips to Bangkok,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Thailand/Trips to Chiang Mai,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Thailand/Trips to Phuket,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Vietnam,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Vietnam/Trips to Hanoi,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to Vietnam/Trips to Ho Chi Minh City,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Asia-Pacific/Trips to the Philippines,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Amsterdam,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Brussels,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Croatia,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Denmark,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Denmark/Trips to Copenhagen,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to France,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to France/Trips to Bordeaux,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to France/Trips to Lyon,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to France/Trips to Marseille,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to France/Trips to Nice,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to France/Trips to Paris,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to France/Trips to Toulouse,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Germany,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Germany/Trips to Berlin,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Germany/Trips to Cologne,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Germany/Trips to Dusseldorf,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Germany/Trips to Frankfurt,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Germany/Trips to Hamburg,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Germany/Trips to Munich,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Germany/Trips to Stuttgart,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Greece,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Helsinki,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Hungary,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Hungary/Trips to Budapest,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Iceland,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Ireland,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Ireland/Trips to Dublin,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Italy,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Italy/Trips to Bologna,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Italy/Trips to Florence,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Italy/Trips to Milan,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Italy/Trips to Naples,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Italy/Trips to Rome,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Italy/Trips to Sicily,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Italy/Trips to Venice,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Kiev,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Malta,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Moscow,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Oslo,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Poland,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Poland/Trips to Krakow,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Poland/Trips to Warsaw,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Portugal,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Portugal/Trips to Faro,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Portugal/Trips to Lisbon,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Portugal/Trips to Porto,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Prague,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Romania,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Sofia,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to Alicante,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to Barcelona,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to Bilbao,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to Cordoba,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to Granada,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to Madrid,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to Malaga,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to Mallorca, Ibiza & Balearic Islands",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to Seville,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to Valencia,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Spain/Trips to the Canary Islands,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to St. Petersburg,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Sweden,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Sweden/Trips to Stockholm,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Switzerland,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Switzerland/Trips to Geneva,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Switzerland/Trips to Zurich,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Turkey,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Turkey/Trips to Ankara,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Turkey/Trips to Antalya,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Turkey/Trips to Istanbul,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Turkey/Trips to Izmir,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to Vienna,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to the UK,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to Europe/Trips to the UK/Trips to Birmingham, UK",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to the UK/Trips to Edinburgh,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Europe/Trips to the UK/Trips to Glasgow,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to Europe/Trips to the UK/Trips to London, UK",YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to Europe/Trips to the UK/Trips to Manchester, UK",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Bogota,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Brazil,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Brazil/Trips to Rio de Janeiro,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Brazil/Trips to Salvador,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Brazil/Trips to S瓊o Paulo,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Buenos Aires,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Costa Rica,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Guatemala,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Lima,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Mexico,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Mexico/Trips to Acapulco,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Mexico/Trips to Cancun & Playa del Carmen,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Mexico/Trips to Guadalajara,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Mexico/Trips to Los Cabos,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Mexico/Trips to Mexico City,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Mexico/Trips to Monterrey,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Mexico/Trips to Puerto Vallarta,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Panama,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to Santiago,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to the Caribbean,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to the Caribbean/Trips to Aruba,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to the Caribbean/Trips to Cuba,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to the Caribbean/Trips to Jamaica,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to the Caribbean/Trips to Nassau,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to the Caribbean/Trips to Puerto Rico,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to Latin America/Trips to the Caribbean/Trips to the Dominican Republic,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to Canada,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to Canada/Trips to Calgary,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to Canada/Trips to Montreal,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to Canada/Trips to Ottawa,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to Canada/Trips to Toronto,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to Canada/Trips to Vancouver,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Alaska,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Albuquerque,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Atlanta,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Atlantic City,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Austin,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Baltimore,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Birmingham, AL",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Boston,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Buffalo-Rochester Area,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to California,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to California/Trips to Los Angeles,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to California/Trips to Orange County, CA",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to California/Trips to San Diego,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to California/Trips to San Francisco Bay Area,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Charleston, SC",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Charlotte,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Chicago,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Cincinnati,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Cleveland,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Columbus,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Dallas-Fort Worth,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Denver,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Detroit,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Florida,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Florida/Trips to Fort Lauderdale,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Florida/Trips to Fort Myers,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Florida/Trips to Jacksonville,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Florida/Trips to Key West,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Florida/Trips to Miami,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Florida/Trips to Orlando,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Florida/Trips to Pensacola,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Florida/Trips to Tampa Bay Area,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Gatlinburg,NO,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Greenville, SC",NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Hartford,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Hawaii,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Hawaii/Trips to Maui,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Hawaii/Trips to Oahu,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Hawaii/Trips to the Big Island,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Houston,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Indianapolis,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Kansas City,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Las Vegas,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Little Rock,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Louisville,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Memphis,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Milwaukee,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Minneapolis-Saint Paul,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Myrtle Beach & Grand Strand,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Nashville,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to New Orleans,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to New York City,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Norfolk-Virginia Beach Region,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Ocean City, MD",NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Oklahoma City,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Omaha,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Philadelphia,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Phoenix,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Pittsburgh,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Portland, OR",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Raleigh-Durham Area,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Reno,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Richmond, VA",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Salt Lake City,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to San Antonio,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Savannah,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Seattle,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to St. Louis,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Tucson,YES,YES,YES,YES,NO,YES
+In-Market,"/Travel/Trips by Destination/Trips to North America/Trips to the US/Trips to Washington, D.C.",YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Doha,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Egypt,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Israel,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Jeddah,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Jordan,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Kenya,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Kuwait,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Lebanon,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Morocco,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Riyadh,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to South Africa,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to South Africa/Trips to Cape Town,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to South Africa/Trips to Johannesburg,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to Tehran,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to the United Arab Emirates,YES,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to the United Arab Emirates/Trips to Abu Dhabi,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Trips by Destination/Trips to the Middle East & Africa/Trips to the United Arab Emirates/Trips to Dubai,NO,YES,YES,YES,NO,YES
+In-Market,/Travel/Vacation Packages,YES,YES,NO,NO,NO,NO
+Detailed-demographic,/Education,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Education/Current College Students,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Education/Highest Level of Educational Attainment,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Education/Highest Level of Educational Attainment/Advanced Degree,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Education/Highest Level of Educational Attainment/Bachelor's Degree,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Education/Highest Level of Educational Attainment/High School Graduate,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Company Size,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Company Size/Large Employer (250-10k Employees),NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Company Size/Small Employer (1-249 Employees),NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Company Size/Very Large Employer (10k+ Employees),NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Industry,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Industry/Construction Industry,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Industry/Education Sector,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Industry/Financial Industry,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Industry/Healthcare Industry,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Industry/Hospitality Industry,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Industry/Manufacturing Industry,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Industry/Real Estate Industry,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Employment/Industry/TechNOlogy Industry,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Homeownership Status,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Homeownership Status/Homeowners,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Homeownership Status/Renters,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Marital Status,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Marital Status/In a Relationship,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Marital Status/Married,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Marital Status/Single,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Parental Status,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Parental Status/Parents,NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Parental Status/Parents/Parents of Grade-Schoolers (6-12 years),NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Parental Status/Parents/Parents of Infants (0-1 years),NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Parental Status/Parents/Parents of Preschoolers (4-5 years),NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Parental Status/Parents/Parents of Teens (13-17 years),NO,YES,YES,YES,YES,YES
+Detailed-demographic,/Parental Status/Parents/Parents of Toddlers (1-3 years),NO,YES,YES,YES,YES,YES
